@@ -1,0 +1,270 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Remove page numbering
+\pagestyle{empty}
+
+% Configure hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Ishan Patel - Resume},
+    pdfauthor={Ishan Patel}
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+% Subsection formatting
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{6pt}{2pt}
+
+% Custom command for experience entries
+\newcommand{\experience}[4]{
+    \subsection{#1 \hfill #2}
+    \textit{#3} \hfill #4
+    \vspace{2pt}
+}
+
+% Custom command for education entries
+\newcommand{\education}[4]{
+    \subsection{#1}
+    #2 \hfill #3 \\
+    #4
+    \vspace{2pt}
+}
+
+% Adjust list spacing
+\setlist{nosep, leftmargin=15pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\LARGE\bfseries Ishan Patel} \\
+    \vspace{4pt}
+    He/Him $|$ 413-210-2917 $|$ \href{mailto:patel.ishan.j@gmail.com}{ishanp315@gmail.com} $|$ \href{https://www.linkedin.com/in/ishan-patel-swe/}{LinkedIn}
+\end{center}
+
+\vspace{10pt}
+
+% Summary
+\section{Summary}
+Driven and innovative Software Development Engineer with a Master's in Computer Science and 3+ years of experience in AI/ML, cloud infrastructure, and full-stack development, seeking to leverage expertise in building scalable, efficient, and user-centric software solutions.
+
+% Professional Experience
+\section{Professional Experience}
+
+\experience{Pyronis AI}{August 2025 - Present}{AI/ML Engineer}{}
+\begin{itemize}
+    \item Developed AI agents and tooling for agentic software systems, designing autonomous decision-making capabilities and multi-agent coordination frameworks for complex task execution.
+    \item Built ML infrastructure using NVIDIA TensorRT-LLM SDKs to deploy and optimize large language models on local NVIDIA GPUs, creating OpenAI-compatible chat clients with significantly reduced latency and enhanced data privacy.
+    \item Implemented model optimization techniques including quantization and tensor parallelism, achieving up to 3x faster inference speeds while maintaining model accuracy for production AI agent deployments.
+    \item Designed scalable model serving architecture with load balancing and auto-scaling capabilities to handle concurrent AI agent requests efficiently.
+\end{itemize}
+
+\experience{CISCO Systems Inc., USA}{May 2024 - Aug 2024}{Software Development Engineer II Intern (Data Path Team)}{}
+\begin{itemize}
+    \item Enhanced Cisco's internal tool, 'Autopsy', for debugging large core files by automating numerous manual debugging tasks through Python scripts compatible with the GDB debugger. This improvement increased efficiency and reduced debugging effort (man-hours) by 75\%.
+    \item Delivered the Decryption Policy Wizard end-to-end using the MERN (TypeScript) stack, redesigning the UI from a multi-tabbed flow to a checkbox-based interface. Reduced average user clicks by 60\% and the task completion time by 40\%. Ensured quality with 100\% unit test coverage (Jest) and full E2E tests (Cypress).
+\end{itemize}
+
+\experience{Grey Orange Robotics India Pvt. Ltd, India}{July 2021 - Aug 2023}{Software Development Engineer (Audit Solutioning Team)}{}
+\begin{itemize}
+    \item Delivered a Manager Dashboard App using React (TypeScript), Flask, and SQLAlchemy, transforming task creation from manual API calls to an interactive UI. This new paradigm reduced the warehouse task lifecycle by 10 minutes, a 200\% improvement over the previous baseline.
+    \item Built real-time and batch data pipelines using Flask, Kafka, and SQLAlchemy, integrating bot and inventory data—boosting order fulfillment throughput by 100\% and cutting orchestration time to zero.
+    \item Developed and deployed a TensorFlow ML model on proprietary warehouse telemetry, driving a 30\% reduction in audit-related operational costs by automating schedule optimization.
+    \item Increased unit test coverage from 10\% to 60\% using Erlang (EUnit, CT), leading to a 30\% drop in production issues, and established CI/CD pipelines to support weekly deployments.
+    \item Collaborated cross-functionally within an agile team, mentored engineers, and maintained a 100\% bug resolution rate while supporting heterogeneous databases and implementing data governance best practices.
+\end{itemize}
+% \experience{Grey Orange Robotics India Pvt. Ltd, India}{July 2021 - Aug 2023}{Software Development Engineer (Warehouse Audit \& Station Management Team)}{}
+% \begin{itemize}
+%     \item Delivered the Audit integration for Zero Walk warehouse automation solution using Erlang, integrating Ranger Goods-to-Person robotics and the GreyMatter operating system to fully eliminate manual walking in order fulfillment, enabling simultaneous multi-order picking and increasing warehouse efficiency by up to 10x compared to conventional automated systems.
+%     \item Built real-time and batch data pipelines using Django, Kafka, and SQLAlchemy, integrating bot and inventory data—boosting order fulfillment throughput by 100\% and cutting orchestration time to zero.
+%     \item Increased unit test coverage from 10\% to 60\% using Erlang (EUnit, CT), leading to a 30\% drop in production issues, and established CI/CD pipelines to support weekly deployments.
+%     \item Collaborated cross-functionally within an agile team, mentored engineers, and maintained a 100\% bug resolution rate while supporting heterogeneous databases and implementing data governance best practices.
+% \end{itemize}
+
+\experience{IGCAR Kalpakkam, India}{July 2020 - Dec 2020}{Research Intern (Nuclear Reprocessing Unit)}{}
+\begin{itemize}
+    \item Developed a soft temperature sensor in MATLAB using Kalman filtering, deep neural networks, and system identification techniques; achieved 99\% prediction accuracy with an exceptionally low RMS test error of 0.0059°C.
+    \item Presented research findings at NSE-ISOI 2020 (IISc); this innovative solution enabled 100\% elimination of human exposure to hazardous nuclear waste during monitoring, significantly advancing safety standards and automation.
+\end{itemize}
+
+% Projects
+\section{Projects}
+
+\subsection{GenAI Resume Builder – LLMs, GenAI, FastAPI, ML SysOps, PDF/Docx, ATS Optimization, Cursor}
+\begin{itemize}
+    \item Developed a GenAI-powered web service that auto-generates ATS-friendly, one-page resumes by combining structured user input and job descriptions using the gemini2.5 model and Google GenAI SDK.
+    \item Built a modular FastAPI backend with PDF and DOCX export via pdfkit and python-docx, ensuring consistent formatting across outputs.
+    \item Deployed a scalable inference pipeline on AWS (ECS/Fargate or Lambda) with Docker containers, CI/CD via GitHub Actions, and vector memory (FAISS) for efficient session context reuse.
+\end{itemize}
+
+\subsection{Real-Time Sentiment Analytics Pipeline - GCP, Kafka, Elasticsearch, Kibana, BigQuery, Spark}
+\begin{itemize}
+    \item Built a scalable real-time pipeline using Apache Kafka and PySpark Structured Streaming to ingest, process, and analyze Reddit data. Applied NLP models (Hugging Face, TextBlob) for sentiment classification and indexed enriched results into Elasticsearch.
+    \item Used Databricks Community Edition to run sentiment classification workflows and persist intermediate results as Delta Tables, enabling efficient querying and reuse for downstream analytics and ML tasks.
+    \item Integrated final output into Google BigQuery and developed interactive Kibana dashboards to visualize sentiment trends and support data-driven decision-making.
+\end{itemize}
+
+\subsection{Automatic Differentiation System \& Transformer Model - Deep Learning, Transformers, ML SysOps, CUDA, ML Infrastructure}
+\begin{itemize}
+    \item Built a custom automatic differentiation engine supporting complex operations like MatMul, LayerNorm, and Softmax, with full forward and backward pass functionality implemented from scratch in Python, replicating core PyTorch tensor operations.
+    \item Developed a Vision Transformer model using the custom automatic differentiation system, incorporating self-attention mechanisms and feed-forward layers for robust image understanding and representation learning.
+    \item Designed fused neural network operations that achieved a 1.3–1.7× speedup over baseline implementations, while preserving numerical accuracy within a tolerance of 1e-4 across various benchmarks.
+\end{itemize}
+
+\subsection{NaLIR, Natural Language Interface to Relational Databases - Database Programming, NLP, PEFT}
+\begin{itemize}
+    \item Created an interactive interface in Python that uses natural language processing techniques to convert user queries into SQL statements and resolve ambiguities and provide explanations to users.
+    \item Utilized a query tree data structure to represent semantic meaning that provided an intermediate representation between linguistic parse trees and SQL statements.
+    \item Expanded the project by integrating large language models (LLMs) to convert text to SQL, building an evaluation framework, and implementing fine-tuning techniques like LoRA and MoME to reduce training time and improve model accuracy.
+\end{itemize}
+
+% Education
+\section{Education}
+
+\education{The University of Texas at Dallas}{Master of Computer Science}{Aug 2023 - May 2025}{Courses: Machine Learning, Artificial Intelligence, Big Data Systems, Operating Systems, Natural Language Processing, Design \& Analysis of Algorithms, Data Structures \& Algorithms, Quantum Computing}
+
+\education{BITS Pilani Goa, India}{Bachelor of Electrical and Electronics Engineering}{July 2017 - May 2021}{Courses: Object-Oriented Programming, Neural Networks \& Fuzzy Logic, Computer Programming, Computer Architecture, Optimization}
+
+% Skills
+\section{Skills}
+\textbf{Languages:} C, C++, Python, Java, Go, Erlang, MATLAB, R, Bash \\
+\textbf{Web \& Tools:} Flask, Express.js, Next.js, React, REST APIs, Git, Linux, Docker, Kubernetes, Microsoft Azure \\
+\textbf{Data \& ML:} SQL (Postgres, Influx, Mongo), Pandas, PyTorch, TensorFlow, Spark, MLflow, BigQuery, CUDA, Large Language Models (LLMs) \\
+\textbf{Tech Stack:} Redis, Kafka, GCP, TCP/IP, LangChain, MLlib, Jira
+\end{document}
+
+
+
+
+
+
+
+
+
+
+
+% \documentclass[a4paper,10pt]{article}
+% \usepackage[left=0.75in,top=0.5in,right=0.75in,bottom=0.5in]{geometry}
+% \usepackage{fontawesome5}
+% \usepackage{hyperref}
+% \usepackage{academicons}
+% \usepackage{xcolor}
+% \usepackage{titlesec}
+% \usepackage{enumitem}
+
+% % Define colors
+% \definecolor{primary}{HTML}{000000}
+% \definecolor{secondary}{HTML}{2b2b2b}
+% \definecolor{accent}{HTML}{0073b1}
+
+% % Set fonts (example using a common system font)
+% % \usepackage{fontspec}
+% % \setmainfont{Arial} 
+
+% % Title formatting
+% \titleformat{\section}{\color{accent}\scshape\Large\bfseries}{}{0em}{}[\titlerule]
+% \titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1.3ex plus .2ex}
+
+% % Contact info
+% \newcommand{\contactinfo}[4]{
+%     \begin{center}
+%         \Huge\bfseries\color{primary}{#1} \\
+%         \vspace{2mm}
+%         \large\color{secondary}
+%         \faEnvelope\enspace #2 \quad
+%         \faPhone\enspace #3 \quad
+%         \faLinkedin\enspace \href{https://www.linkedin.com/in/#4}{linkedin.com/in/#4}
+%     \end{center}
+% }
+
+% \begin{document}
+
+% % --- CONTACT INFO ---
+% \contactinfo{Ishan Patel}{ishan.patel@example.com}{(123) 456-7890}{ishan-patel} % Placeholder contact info
+
+% % --- SUMMARY ---
+% \section*{Summary}
+% Highly motivated ML Engineer with 2+ years of professional software development experience and a Master's in Computer Science specializing in AI/ML, distributed systems, and security. Proven track record in designing, implementing, and optimizing large-scale, fault-tolerant backend services and machine learning models for real-time applications. Seeking to leverage expertise in LLM training techniques, data optimization, and scalable AI solutions to advance the state of multimodal Large Language Models within the AGI team.
+
+% % --- SKILLS ---
+% \section*{Skills}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item \textbf{Programming:} Python (Advanced), Java, C++, SQL, JavaScript
+%     \item \textbf{ML/DL Frameworks:} PyTorch, TensorFlow, Scikit-learn, Hugging Face
+%     \item \textbf{Data \& Databases:} Kafka, Spark, PostgreSQL, Elasticsearch, MongoDB, Redis, D3.js
+%     \item \textbf{Cloud \& DevOps:} Docker, Kubernetes, AWS (S3, EC2, Lambda), CI/CD, Git, FastAPI, GraphQL
+%     \item \textbf{Systems:} Microservices, RESTful APIs, Distributed Systems, Cloud-Native Architecture, Linux
+% \item \textbf{ML Concepts:} LLM Fine-tuning/Distillation, Adversarial ML, Time-series Analysis, NLP, Computer Vision
+% \end{itemize}
+
+% % --- EXPERIENCE ---
+% \section*{Experience}
+% \vspace{-1mm}
+% \noindent\textbf{Graduate Research Assistant} \hfill 2024 – Present
+% \linebreak \emph{University of Texas System / Research Lab, Dallas, TX}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item Designed and implemented secure, scalable backend data flows for research systems using \textbf{Python, FastAPI, and GraphQL}.
+%     \item Developed interactive visualization dashboards for real-time data tracking utilizing \textbf{React and D3.js}.
+%     \item Evaluated and integrated open-source solutions into secure, university-wide research infrastructure, bridging research and engineering.
+% \end{itemize}
+
+% \vspace{1mm}
+% \noindent\textbf{Software Development Engineer II Intern} \hfill May 2024 – Aug 2024
+% \linebreak \emph{Cisco Systems, Inc., Remote / San Jose, CA}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item Developed automation utilities and scripts to streamline internal development processes and \textbf{CI/CD integration pipelines}.
+%     \item Revamped user interfaces for internal policy management tools, improving developer experience.
+%     \item Collaborated with senior engineers on design reviews and release cycles within an agile enterprise environment.
+% \end{itemize}
+
+% \vspace{1mm}
+% \noindent\textbf{Software Development Engineer} \hfill July 2021 – July 2023
+% \linebreak \emph{GreyOrange Robotics, Gurgaon, India}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item Designed and developed scalable \textbf{RESTful APIs} and \textbf{microservices} for warehouse automation workflows using \textbf{Python, Kafka, PostgreSQL, and Docker}.
+%     \item Architected cloud-native backend systems integrating real-time robotic telemetry and \textbf{AI-driven decision engines} across 120+ global locations.
+%     \item Led migration of monolithic systems to a distributed service-oriented architecture, \textbf{reducing latency and improving maintainability}.
+%     \item Engineered robust, fault-tolerant systems ensuring high uptime under dynamic warehouse conditions and high traffic.
+% \end{itemize}
+
+% \vspace{1mm}
+% \noindent\textbf{Research Intern} \hfill May 2020 – July 2020
+% \linebreak \emph{Indira Gandhi Centre for Atomic Research (IGCAR), Kalpakkam, India}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item Developed soft sensors for predictive maintenance in nuclear reactor systems using \textbf{machine learning}.
+%     \item Investigated and applied \textbf{time-series modeling techniques} for estimating reactor core temperature from sensor logs.
+% \end{itemize}
+
+% % --- EDUCATION ---
+% \section*{Education}
+% \vspace{-1mm}
+% \noindent\textbf{Master of Science in Computer Science} \hfill Aug 2023 – May 2025 (Expected)
+% \linebreak \emph{The University of Texas at Dallas (UTD), Richardson, TX, USA}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item \textbf{Relevant Coursework:} Machine Learning, Big Data Systems, Artificial Intelligence, Data \& Application Security, Cloud Computing.
+%     \item \textbf{Projects:}
+%     \begin{itemize}[leftmargin=*,itemsep=0pt,parsep=0pt]
+%         \item Built and evaluated \textbf{adversarial attacks and defenses on deep learning models} using PyTorch.
+%         \item Developed natural language to SQL query generation systems using \textbf{Large Language Models (LLMs)}.
+%         \item Implemented real-time stream processing with \textbf{Kafka, Spark, Elasticsearch, and Kibana} for entity analysis.
+%     \end{itemize}
+% \end{itemize}
+
+% \vspace{1mm}
+% \noindent\textbf{Bachelor of Engineering in Electrical and Electronics Engineering} \hfill Aug 2017 – July 2021
+% \linebreak \emph{Birla Institute of Technology and Science (BITS), Pilani – Goa Campus, India}
+% \begin{itemize}[leftmargin=*,itemsep=1pt,parsep=0pt]
+%     \item \textbf{Relevant Coursework:} Machine Learning, Computer Networks, Digital Signal Processing, Embedded Systems Design, Control Systems.
+% \end{itemize}
+
+% \end{document}

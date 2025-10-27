@@ -1,0 +1,121 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Remove page numbering
+\pagestyle{empty}
+
+% Configure hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Ishan Patel - Resume}, 
+    pdfauthor={Ishan Patel}          
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+% Subsection formatting
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{6pt}{2pt}
+
+% Custom command for experience entries
+\newcommand{\experience}[4]{
+    \subsection{#1 \hfill #2}
+    \textit{#3} \hfill #4
+    \vspace{2pt}
+}
+
+% Custom command for education entries
+\newcommand{\education}[4]{
+    \subsection{#1}
+    #2 \hfill #3 \\
+    #4
+    \vspace{2pt}
+}
+
+% Adjust list spacing
+\setlist{nosep, leftmargin=15pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\LARGE\bfseries ISHAN PATEL} \\
+    \vspace{4pt}
+    Dallas, TX $|$ (214) 555-1234 (Placeholder) $|$ \href{mailto:ishan.patel@example.com}{ishan.patel@example.com} (Placeholder) $|$ \href{https://www.linkedin.com/in/ishanpatel/}{LinkedIn} (Placeholder)
+\end{center}
+
+\vspace{10pt}
+
+% Summary
+\section{Summary}
+Highly accomplished ML Engineer with a Master's in CS specializing in AI/ML and distributed systems, and 3+ years of professional experience in software development. Proven track record in designing and implementing large-scale machine learning models, streaming architectures, and advanced NLP systems. Seeking to leverage expertise in LLM training, optimization, and scalable AI solutions to advance AGI at Amazon.
+
+% Professional Experience
+\section{Professional Experience}
+
+\experience{Cisco}{Summer 2024}{Software Development Engineer II}{San Jose, CA}
+\begin{itemize}
+    \item Contributed to backend engineering and developer enhancement projects, improving system performance and refining APIs.
+    \item Implemented user interfaces to enhance usability and efficiency for internal tools, collaborating with cross-functional teams.
+    \item Navigated and contributed to complex enterprise-scale software architectures, demonstrating adaptability and effective integration.
+\end{itemize}
+
+\experience{GreyOrange Robotics India Pvt. Ltd.}{May 2021 - July 2023}{Software Development Engineer}{Gurgaon, India}
+\begin{itemize}
+    \item Designed and implemented software systems for robotic automation platforms, ensuring seamless hardware-software integration.
+    \item Delivered developer enhancement scripts and optimized workflows, significantly improving team productivity and development cycles.
+    \item Developed and maintained backend services for robotic control and monitoring, contributing to production-grade solutions in a fast-paced environment.
+\end{itemize}
+
+\experience{Indira Gandhi Centre for Atomic Research (IGCAR)}{July 2020 - Dec 2020}{Research Intern}{Kalpakkam, India}
+\begin{itemize}
+    \item Developed a soft sensor system using advanced data analysis to estimate process variables in nuclear research environments.
+    \item Applied data-driven modeling and validation under strict safety and accuracy constraints, enhancing process monitoring capabilities.
+\item Contributed to improved operational efficiency and reliability through precise, data-driven estimations.
+\end{itemize}
+
+% Projects
+\section{Projects}
+
+\subsection{Large Language Model-based Text-to-SQL System - PyTorch, LLMs, Semantic Parsing}
+\begin{itemize}
+    \item Extended NaLIR architecture and developed a text-to-SQL model leveraging Large Language Models, demonstrating expertise in semantic parsing and query optimization.
+    \item Achieved high accuracy in converting natural language questions into SQL queries, advancing capabilities in AI-driven data management.
+\end{itemize}
+
+\subsection{Real-time Streaming Data Pipeline - Spark Streaming, Kafka, Elasticsearch, Python}
+\begin{itemize}
+    \item Implemented end-to-end Spark Streaming pipelines for real-time text data from Reddit/NewsAPI, integrated with Kafka and Elasticsearch.
+    \item Engineered real-time named entity extraction and data visualization in Kibana, showcasing proficiency in scalable streaming architectures.
+\end{itemize}
+
+\subsection{YOLO-based Object Detector - PyTorch, Computer Vision}
+\begin{itemize}
+    \item Developed a custom YOLO-based object detector in PyTorch, including DataLoader, network implementation, and loss function design.
+    \item Trained and tested the model end-to-end, demonstrating strong skills in complex machine learning pipeline management and deep learning.
+\end{itemize}
+
+% Education
+\section{Education}
+
+\education{M.S. in Computer Science}{The University of Texas at Dallas}{May 2025 (Expected)}{Specialization: Machine Learning, Data Systems, Cloud Computing, Distributed Systems}
+\education{B.E. in Electrical and Electronics Engineering}{BITS Pilani, Goa, India}{May 2021}{Relevant Coursework: Data Structures \& Algorithms, Operating Systems, Database Management Systems}
+
+% Skills
+\section{Skills}
+\textbf{Programming:} Python, C, Erlang \\
+\textbf{Machine Learning:} PyTorch, TensorFlow, Scikit-learn, NLP, Deep Learning, Computer Vision, Adversarial Robustness, Fine-tuning, Distillation \\
+\textbf{Big Data/Distributed Systems:} Spark (Streaming), Kafka, Databricks, Elasticsearch, Hadoop, Distributed Databases \\
+\textbf{Cloud Platforms:} AWS (S3, EC2), Docker, Kubernetes \\
+\textbf{Web Technologies:} React, REST APIs \\
+\textbf{Tools \& Methodologies:} Git, Agile/Scrum, CI/CD, System Design, Data Structures, Algorithms
+
+\end{document}

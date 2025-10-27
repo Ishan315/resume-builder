@@ -1,0 +1,104 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[left=0.75in,right=0.75in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+% Remove page numbering
+\pagestyle{empty}
+
+% Configure hyperlinks
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Your Name - Resume}, % Placeholder
+    pdfauthor={Your Name}          % Placeholder
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+% Subsection formatting
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+\titlespacing{\subsection}{0pt}{6pt}{2pt}
+
+% Custom command for experience entries
+\newcommand{\experience}[4]{
+    \subsection{#1 \hfill #2}
+    \textit{#3} \hfill #4
+    \vspace{2pt}
+}
+
+% Custom command for education entries
+\newcommand{\education}[4]{
+    \subsection{#1}
+    #2 \hfill #3 \\
+    #4
+    \vspace{2pt}
+}
+
+% Adjust list spacing
+\setlist{nosep, leftmargin=15pt}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\LARGE\bfseries YOUR NAME} \\
+    \vspace{4pt}
+    City, State $|$ Phone $|$ \href{mailto:email@example.com}{Email} $|$ \href{https://www.linkedin.com/in/yourlinkedin/}{LinkedIn}
+\end{center}
+
+\vspace{10pt}
+
+% Summary
+\section{Summary}
+Summary goes here. Keep it concise (2-3 lines).
+
+% Professional Experience
+\section{Professional Experience}
+
+\experience{Company Name}{Start Date - End Date}{Job Title}{City, State}
+\begin{itemize}
+    \item Achievement 1: Use strong action verbs and quantify results.
+    \item Achievement 2: Describe the technology and impact.
+    \item Achievement 3: Highlight collaboration or leadership.
+\end{itemize}
+
+\experience{Another Company}{Start Date - End Date}{Another Title}{City, State}
+\begin{itemize}
+    \item Achievement 1.
+    \item Achievement 2.
+\end{itemize}
+
+% Projects
+\section{Projects}
+
+\subsection{Project Title - Technologies Used, Key Areas}
+\begin{itemize}
+    \item Key detail 1.
+    \item Key detail 2.
+\end{itemize}
+
+\subsection{Another Project - More Technologies}
+\begin{itemize}
+    \item Key detail 1.
+\end{itemize}
+
+% Education
+\section{Education}
+
+\education{Degree Name}{Institution Name}{Start Date - End Date}{Relevant coursework or minor}
+
+\education{Another Degree}{Another Institution}{Start Date - End Date}{Relevant coursework or GPA (optional)}
+
+% Skills
+\section{Skills}
+\textbf{Category 1:} List of skills separated by commas \\
+\textbf{Category 2:} List of skills separated by commas \\
+\textbf{Category 3:} List of skills separated by commas
+
+\end{document}

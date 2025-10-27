@@ -1,0 +1,27 @@
+﻿CareerEd logo 
+
+ATS Resume Resources
+What is an ATS Resume? 
+An ATS Resume is one that is scanned by ATS (Applicant Tracking Systems), for relevant keywords. These keywords include skills, job titles, and your educational background. Proper formatting and including the right keywords can ensure your resume passes the scan, and then gets reviewed by a recruiter. 
+Why is an ATS important? 
+During the application process, companies can receive hundreds to even thousands of resumes. To parse through these quickly, different companies can have different keywords, or specifications that they want candidates to have. 70% - 75% of resumes are screened out by Applicant Tracking System. For efficiency, they use ATS to quickly sort the resumes that have these keywords, so that a human recruiter can look at a more pointed list. 
+You may be a great candidate for the position – however, if you don’t pass the ATS scan, your resume will not be selected to get read. That’s why it is crucial to have the correct format/template. 
+
+
+Acceptable formats: pdf, doc, docx 2 
+Using specific keywords: 
+This varies per company, and per job role. For example, a medical device company could screen with the word “blood”, highlighting candidates who might have “blood glucose meter”, “blood collection device”, and similarly related device experience on their resume. To get the best sense of what keywords might be scanned, look at the job description or the company website. Especially if some of those words are reused, they might be great to put on your resume. Be careful not to crowd your resume – optimize use of those relevant keywords, but make sure your sentences remain grammatically correct. 
+
+
+Tips to Tailor an ATS Resume: 
+* Keep simplified resume format and structure 
+* Use keywords 
+* Highlight transferable skills 
+*  Highlight action verbs 
+* Copy Job Description into a word cloud to identify top keywords 
+* Modify course names and projects as needed 
+* Use exact terms and/or acronyms that are used on the job description 
+* If pivoting, add a summary with transferable skills 
+* Use 10-12 font size 
+* Use Sans Serif or Serif fonts (ex: arial, calibri, etc.) 
+* Avoid Charts, Columns, and Tables

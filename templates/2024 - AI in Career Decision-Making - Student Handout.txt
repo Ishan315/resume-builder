@@ -1,0 +1,77 @@
+﻿CareerEd logo 
+
+What are AI Prompts
+AI prompts are instructions or inputs given to an artificial intelligence system, like ChatGPT, designed to generate a specific response or output. For additional information, please refer to the AI in Career Decision-Making page.
+Tips for Writing Effective AI Prompts 
+Asking clear and well-structured questions can significantly improve the quality and relevance of responses from AI systems. Here are several tips to help you structure your prompts more effectively:
+
+
+1. Assign a Specific Identity: Give your model a role and provide detailed instructions to prevent errors and ensure high-quality results. For example:
+   * You are a recruiter for this role [insert job description]. What questions are you likely to ask me in an interview?
+2. Specify the Desired Detail Level: If you're looking for a brief overview or a deep dive into a topic, mention this in your prompt. For example: 
+   * Give me a brief overview of ...
+   * Explain in detail how ...
+3. Include Context: If your question builds on specific knowledge, a scenario, or requires understanding a particular context, include that information in your question. For example: 
+   * Develop a problem-solving scenario that someone working as a [job title] might encounter. Do not solve the problems, but display several solutions and allow me to choose.
+4. Use Clear and Concise Language: Avoid using overly complex sentences or jargon that might be misunderstood. 
+5. Ask One Question at a Time: If you have multiple questions, consider asking them separately. You can also ask follow up questions to refine the responses. 
+6. Clarify the Type of Response Needed: If you're looking for an explanation, comparison, suggestion, or any other type of response, specify this in your question. For example: 
+   * Can you compare ... 
+   * What are your suggestions for ...
+7. Experiment with Question Formats: If you're not getting the response you expected, try rephrasing your question or changing the structure. 
+By following these prompt tips, you can craft questions that are more likely to elicit informative, accurate, and useful responses from AI tools. 
+Examples of AI Prompts for Your Career Planning
+
+
+AI Prompts to Identify Potential Employers or Job Roles https://careered.stanford.edu/career-resources/discover#researching
+
+
+* What are some entry-level positions in the [industry]?
+* Here's a snapshot of my current role. As a seasoned career coach, please create a list of possible career paths [insert details about your current work]
+* Based on the experiences found in my resume, what are ten career fields I may want to explore? [insert resume]
+* Since I’m a strong communicator and writer, which careers use these skills?
+* Create a list of the top 50 nonprofit consulting employers in the Northeast U.S. that typically hire recent graduates.
+* What are some entry-level positions for people with a bachelor’s degree in [major]?
+* I want to [insert career goals]. My current work is [insert details about your current job]. Create a 5-year career development plan that helps me to reach my goals.
+* Which careers blend [major or skill] and [major or skill]?
+* Which technology companies have the best-demonstrated track record for promoting marginalized communities?
+* Identify all of the open faculty job listings for [insert discipline] in [insert region of the country]. 
+
+
+AI Prompts to Prepare for Interviews https://careered.stanford.edu/career-resources/apply#interviewing
+* Generate 6-7 behavioral interview questions based on the job description below. [insert job description]
+* Craft a response to [interview question] based on the experience of an undergraduate majoring in English. Use the STARS method.
+* What is the [company] culture like? Describe the different divisions within [company].
+* What are some [industry] trends?
+* What are five questions I can ask in an interview that will give me insight into a company's culture and commitment to diversity, equity, and inclusion?
+* Generate 10 specific likely interview questions based on this job posting [insert job posting].
+* Based on my resume, what’s a confident, specific, and engaging answer for [question]? [insert resume]. 
+* Ask me [the interview question you'd like to practice], and I'll share my response. Offer feedback from the perspective of a hiring manager of [the position]: Which aspects of my answer were noteworthy? What elements were lacking? Considering interview best practices, identify my strengths and suggest areas for improvement.
+
+
+AI Prompts to Prepare for Informational Interviews https://careered.stanford.edu/career-resources/discover#informational
+* Generate 10 specific  questions for an informational interview with the position of [title] in [industry]
+* Generate a 200-character tailored LinkedIn connection request based on this alum’s profile. [Insert alumni’s public LinkedIn profiles]
+
+
+AI Prompts to Help You Negotiate a Job Offer https://careered.stanford.edu/career-resources/apply#negotiating
+* What is the cost of living in [location] for a recent college graduate living on their own?
+* What is the average rent for a studio apartment in [location]?
+* What is the salary range for software engineers at [company]?
+* I want to practice deliberately on how to conduct salary negotiations. You will be my negotiation teacher. You will simulate a detailed scenario in which I have to engage in a negotiation. You will fill the role of the hiring manager; I will fill the role of the job candidate. You will ask for my response to one question in each step of the scenario and wait until you receive it. After getting my response, you will grade my response and give me detailed feedback about what to do better using the science of negotiation.
+AI Prompts to Write Your Resume https://careered.stanford.edu/career-resources/apply#resumes
+ 
+* Review my resume as a professional career coach would, and identify five improvements. [insert resume]
+* How can I improve my resume to increase the ATS match score for this job [insert resume [insert job description]? 
+* Using my approved template, generate a resume/cover letter based on this job description. Review my resume like an expert coach and let me know five specific changes I can make based on this job description. [insert job description]
+* Improve the following resume descriptions by highlighting the skills of market research and collaboration [insert other skills]. [insert resume]
+* Make suggestions so that the uploaded resume reflects my attention to detail and ability to work collaboratively with other team members since these are the top strengths I want to showcase to potential employers. [insert resume]
+* Use strong action verbs to craft 3-5 resume bullet points that describe my experience as a teaching assistant for [insert name and description of class].
+AI Prompts to Write Your Cover Letter https://careered.stanford.edu/career-resources/apply#coverletters
+
+
+* Write a 3-paragraph cover letter in a formal tone using experiences from my resume that align with this job description. [insert job description] [insert resume]
+* Review my cover letter and add a few sentences explaining that I am a strong problem solver. [insert cover letter]
+
+
+Please refer to the AI in Career Decision-Making page for additional information.
